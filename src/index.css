@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-outfit: 'Outfit', sans-serif;
+
+  --color-bg-deep: #030712;
+  --color-bg-surface: #0f172a;
+  --color-primary: #3b82f6;
+  --color-accent: #8b5cf6;
+  --color-text-main: #f8fafc;
+  --color-text-dim: #94a3b8;
+
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(15, 23, 42, 0.6);
+  --glass-highlight: rgba(255, 255, 255, 0.03);
+}
+
+body {
+  font-family: var(--font-outfit);
+  background-color: var(--color-bg-deep);
+  color: var(--color-text-main);
+  overflow-x: hidden;
+  selection-background: var(--color-primary);
+  selection-color: #ffffff;
+}
